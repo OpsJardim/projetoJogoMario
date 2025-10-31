@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img{
+    image-rendering: pixelated;
+}
+
+
+
+.game-board{
+    width: 100%;
+    height: 960px;
+    border-bottom: 18px solid green;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(to top,#c9efff 0%, #1ebefd 100%);
+}
+
+.pipe{
+    position: absolute;
+    bottom: 0;
+    width: 80px;
+    animation: pipe-animation 1.5s infinite linear;
+}
+
+.mario{
+    width: 150px;
+    position: absolute;
+    bottom: 0;
+}
+
+.clouds{
+    width: 550px;
+    position: absolute;
+    animation: clouds-animation 10s infinite linear;
+}
+
+.jump{
+    animation: jump 500ms ease-out;
+}
+
+.botaoStart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 8%;
+    height: 50px;
+    background-color: red;
+    border-radius: 2px 1.5px #313131;
+}
+
+.score{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-family: 'Press Start 2P';
+    font-size: 20px;
+    color: #fff;
+    text-shadow: 2px 2px #000;
+}
+
+@keyframes clouds-animation {
+    from{
+        right: -550px;
+    }
+
+    to{
+        right: 100%;
+    }
+    
+}
+
+@keyframes jump{
+    0%{
+        bottom: 0;
+    }
+    40%{
+        bottom: 180px;
+    }
+    60%{
+        bottom: 180px;
+    }
+    100%{
+        bottom: 0;
+    }
+    
+}
+
+@keyframes pipe-animation {
+    from{
+        right: 0;
+    }
+    to{
+        right: 100%;
+    }
+}
